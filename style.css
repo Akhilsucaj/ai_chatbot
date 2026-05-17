@@ -1,0 +1,147 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  transition:0.3s;
+}
+
+.container{
+  width:400px;
+  max-width:95%;
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.top-bar{
+  background:#007bff;
+  color:white;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.top-bar button{
+  background:none;
+  border:none;
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+}
+
+.chat-box{
+  height:450px;
+  overflow-y:auto;
+  padding:15px;
+  background:#f9f9f9;
+}
+
+.message{
+  padding:10px 15px;
+  margin:10px 0;
+  border-radius:12px;
+  width:fit-content;
+  max-width:80%;
+  animation:fadeIn 0.3s ease;
+}
+
+.user{
+  background:#007bff;
+  color:white;
+  margin-left:auto;
+}
+
+.bot{
+  background:#e5e5ea;
+  color:black;
+}
+
+.input-area{
+  display:flex;
+  padding:10px;
+  border-top:1px solid #ddd;
+}
+
+.input-area input{
+  flex:1;
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:8px;
+  outline:none;
+}
+
+.input-area button{
+  margin-left:8px;
+  border:none;
+  background:#007bff;
+  color:white;
+  padding:10px 14px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.faq-container{
+  padding:10px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  border-top:1px solid #ddd;
+}
+
+.faq{
+  border:none;
+  padding:8px 12px;
+  background:#e0e0e0;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.dark-mode{
+  background:#1e1e1e;
+}
+
+.dark-mode .container{
+  background:#2b2b2b;
+}
+
+.dark-mode .chat-box{
+  background:#1f1f1f;
+}
+
+.dark-mode .bot{
+  background:#444;
+  color:white;
+}
+
+.dark-mode input{
+  background:#333;
+  color:white;
+  border:none;
+}
+
+.dark-mode .faq{
+  background:#555;
+  color:white;
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
